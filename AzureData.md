@@ -1,3 +1,5 @@
+AzureData is an iOS client SDK for Microsoft's [Azure Cosmos DB](https://aka.ms/cosmosdb) [DocumentDB API](https://docs.microsoft.com/en-us/azure/cosmos-db/sql-api-introduction) written in Swift.
+
 # Configure
 
 Before making calls to AzureData, you'll need to call `AzureData.configure`.  We recommend doing this in `application(_:didFinishLaunchingWithOptions:)`.
