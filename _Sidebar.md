@@ -1,4 +1,4 @@
-**[[Azure.iOS|Home]]**
+**[[SDKs|Home]]**
 - [[AzureCore]]
 - [[AzureAuth]]
 - [[AzureData]]
@@ -8,11 +8,11 @@
 --   
 
 **[[Requirements]]**
-- [[Requirements AzureCore]]
-- [[Requirements AzureAuth]]
-- [[Requirements AzureData]]
-- [[Requirements AzurePush]]
-- [[Requirements AzureStorage]]
+- [[AzureCore|Requirements AzureCore]]
+- [[AzureAuth|Requirements AzureAuth]]
+- [[AzureData|Requirements AzureData]]
+- [[AzurePush|Requirements AzurePush]]
+- [[AzureStorage|Requirements AzureStorage]]
 
 --
 
