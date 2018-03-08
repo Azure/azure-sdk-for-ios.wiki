@@ -1,5 +1,4 @@
-# AzureCore Requirements
-
+# Features
 - Secure Storage (Keychain/Keystore)
 - Preferences (UserDefaults/Preferences)
 - Reachability

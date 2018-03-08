@@ -1,4 +1,4 @@
-# Requirements AzureData
+# Notes
 
 - Cosmos DB [DocumentDB/SQL API](https://docs.microsoft.com/en-us/rest/api/documentdb/) Coverage
 - Well-defined auth model (TokenProvider)
@@ -45,32 +45,3 @@
     - Caching (HTTP cache + disk?)
     - Transaction support?
     - Realtime DB (websocket-based connection to support real time push/pull a la Firebase)
-
-# Offline
-
-
-
-- Cache everything by default
-    - Disk (maybe memory in the future)
-    - API for:
-        - Opt per document/collection
-        - Purge
-        - 
-    - Cache size limit/expiration
-        - Options
-- Syncing/Concurrency Options
-    - Latest wins (silent)
-    - Mine wins (silent)
-    - Manual (callback)
-- Get cached docs
-- Queue changes
-- Flag for transparent sync (agressive, 10 seconds, etc.)
-
-
-
-
-
-
-
-
-

@@ -1,4 +1,4 @@
-# Requirements AzureAuth
+# Notes:
 
 - Auth against Azure App Service
 - Support all Identity Providers supported by Azure App Service Auth
