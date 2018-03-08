@@ -1,4 +1,24 @@
-# Notes
+## Offline Persistence
+
+### Phase 1: Simple Data Persistence
+- Offline persistence is enabled by default (for all resources)
+- User has option to disable offline persistence (for all resources)
+- Data is written remotely before caching locally
+- Only READING is supported while device is offline, WRITE throws a (useful) error
+- Add `fromCache` to response object when returning data from cache (device offline)
+
+### Phase 2: Offline Write
+- Add WRITE support when offline
+- Automatically push any local changes as soon as device comes back online
+
+### Phase 3
+- User has option to disable offline persistence for collections _only_ (documents would respect parent collection option persistence)
+
+### Phase 4
+- Add Time-To-Live (TTL) functionality to improve GET performance for non-volatile data
+
+
+## Initial Notes
 
 - Cosmos DB [DocumentDB/SQL API](https://docs.microsoft.com/en-us/rest/api/documentdb/) Coverage
 - Well-defined auth model (TokenProvider)
