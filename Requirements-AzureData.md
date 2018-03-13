@@ -1,15 +1,29 @@
 ## Offline Persistence
 
+### Phase 0: Before Offline Persistence
+- Add [metadata](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.documents.client.resourceresponse-1?view=azure-dotnet) to response object
+- [Implement optimistic concurrency control (OCC)](https://docs.microsoft.com/en-us/azure/cosmos-db/faq#how-does-the-sql-api-provide-concurrency) by adding appropriate Headers
+    - `If-None-Match` on all GET
+    - `If-Modified-Since` on GET (ignored when `If-None-Match` is specified)
+    - `If-Match` on PUT and DELETE
+- Conflict resolution
+    - Latest wins (silent)
+    - Mine wins (silent)
+    - Manual (callback)
+
 ### Phase 1: Simple Data Persistence
 - Offline persistence is enabled by default (for all resources)
 - User has option to disable offline persistence (for all resources)
-- Data is written remotely before caching locally
+- Data is _successfully_ written remotely before caching locally
 - Only READING is supported while device is offline, WRITE throws a (useful) error
 - Add `fromCache` to response object when returning data from cache (device offline)
+- Add metadata to response object
 
 ### Phase 2: Offline Write
 - Add WRITE support when offline
+- Queue writes when offline
 - Automatically push any local changes as soon as device comes back online
+    - Send global notification to let user know data changed
 
 ### Phase 3
 - User has option to disable offline persistence for collections _only_ (documents would respect parent collection option persistence)
