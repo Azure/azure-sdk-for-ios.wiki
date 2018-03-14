@@ -11,11 +11,13 @@
 ## Secure Storage
 Secure storage of tokens/secrets/etc. and possibly the ability to share those across SDKs.
 
+
 ## Preferences
 
 
 ## Reachability
 Find small implementation (published under MIT) and add *source* to project opposed to referencing a dependency.
+
 
 ## Logging
 
@@ -27,5 +29,6 @@ Utilities to support things like
 
 
 ## User Agent Generation
+
 
 ## Base Errors
