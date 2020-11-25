@@ -1,2 +1,3 @@
 - **[[Home]]**
   - [[Generating Swift Interface Files]]
+  - [[Publishing Jazzy Docs to GitHub.io]]
