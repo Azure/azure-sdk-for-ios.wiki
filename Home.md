@@ -1,1 +1,1 @@
-Welcome to the Azure.iOS wiki!
+Welcome to the Azure SDK for iOS wiki!
