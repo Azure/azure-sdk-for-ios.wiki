@@ -1,4 +1,6 @@
 - **[[Home]]**
   - [[Generating Swift Interface Files]]
+- **[[Release]]**
+  - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
   - [[Publishing Cocoapods]]
