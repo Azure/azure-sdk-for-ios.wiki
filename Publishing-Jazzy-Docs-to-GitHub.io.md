@@ -2,7 +2,7 @@
 1. Run `pod install` to ensure the Pods project is up to date.
 1. Ensure you are at the root directory of the repo.
 1. Ensure that all Jazzy configurations in `jazzy/*.yml` are updated with the current SDK version.
-1. Run `Scripts/build_api_docs.sh <library name> <library name> ...` to generate Jazzy docs for all the libraries that are published. This step also generates a new `index.html` page which has a link to ONLY the libraries you just generated. So if you only generated updated docs for one existing library, DO NOT replace the `index.html` page in step 9.
+1. Run `eng/scripts/build_api_docs.sh <library name> <library name> ...` to generate Jazzy docs for all the libraries that are published. This step also generates a new `index.html` page which has a link to ONLY the libraries you just generated. So if you only generated updated docs for one existing library, DO NOT replace the `index.html` page in step 9.
 1. Run `git checkout gh-pages` to check out the `gh-pages` branch.
 1. Run `rm -rf Azure*` to delete all top-level documentation directories. This ensures that we delete the docs for types that have been removed since the last publish.
 1. Run `mv build/jazzy/* .` to move all the new docs and the new `index.html` page into the root of the repo.
