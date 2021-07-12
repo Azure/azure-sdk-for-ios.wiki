@@ -1,6 +1,7 @@
 - **[[Home]]**
   - [[Generating Swift Interface Files]]
   - [[iOS Testing Needs]]
+  - [[Style Guidance for Objective-C Code]]
 - **Release**
   - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
