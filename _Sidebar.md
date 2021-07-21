@@ -1,7 +1,9 @@
-- **[[Home]]**
+- **[[General]]**
   - [[Generating Swift Interface Files]]
-  - [[iOS Testing Needs]]
   - [[Style Guidance for Objective-C Code]]
+- **Testing**
+  - [[Writing End-to-end Tests with AzureTest]]
+  - [[iOS Testing Needs]]
 - **Release**
   - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
