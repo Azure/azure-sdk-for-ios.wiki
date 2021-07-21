@@ -1,3 +1,9 @@
+> **NOTE**
+>
+> We now have APIView support for Swift. You should no longer generate swiftinterface files for API reviews.
+
+***
+
 It can be helpful to see the Swift interface without all of the comments and implementation. To do that:
 
 * Ensure the BUILD_LIBRARY_FOR_DISTRIBUTION setting in the Xcode project file is set to YES.
