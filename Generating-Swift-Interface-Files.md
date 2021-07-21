@@ -1,6 +1,6 @@
 > **NOTE**
 >
-> We now have APIView support for Swift. You should no longer generate swiftinterface files for API reviews.
+> We now have APIView support for Swift. You should no longer generate `*.swiftinterface` files for API reviews.
 
 ***
 
