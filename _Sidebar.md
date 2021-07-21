@@ -2,7 +2,7 @@
   - [[Generating Swift Interface Files]]
   - [[Style Guidance for Objective-C Code]]
 - **Testing**
-  - [[Writing End-to-end Tests with AzureTest]]
+  - [[Writing End to End Tests using AzureTest]]
   - [[iOS Testing Needs]]
 - **Release**
   - [[Release Process]]
