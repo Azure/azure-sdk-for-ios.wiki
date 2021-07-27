@@ -1,14 +1,16 @@
-`AzureTest` is a framework written to help Azure SDK developers write tests for Swift that can be recorded and played back without network connectivity. It leverages a customized fork of the `Venmo/DVR` framework, which itself is based on the popular Ruby `VCR` framework.
+`AzureTest` is a static library written to help Azure SDK developers write tests for Swift that can be recorded and played back without network connectivity. It leverages a customized fork of the `Venmo/DVR` framework, which itself is based on the popular Ruby `VCR` framework.
 
 ## Prerequisites
 
 You will need the following things installed:
 - Powershell
 - Bicep CLI (if using bicep files instead of ARM templates)
+- XCode
+- Swift 5+
 
 ## Getting Started
 
-1. Within your framework's main target, add `AzureTest.framework` under `General > Frameworks and Libraries`.
+1. Within your framework's test targets, add `libAzureTest.a` under `Build Phases > Link Binary With Libraries`.
 2. In `Package.swift`, add `AzureTest` to the dependencies for your test target.
 3. Within the test scheme for your target, ensure you have created and set the following environment variables:
   - `TEST_MODE`: Set to either "record" or "playback".
@@ -38,7 +40,9 @@ Most tests require some Azure resources to be set up prior to running, and these
 
 1. Change the `TEST_MODE` environment variable in your target's Test scheme to "playback".
 2. Run the tests. They should complete much faster and without any network connectivity.
+3. Remove the `test-settings.plist` reference from your test folder before committing it or you will get a build error that the input file is not found.
 
 ## Troubleshooting
 
 - If playback mode fails, ensure you have added the recording files to the project.
+- If you get a build error when creating a PR, ensure you have removed the reference to `test-setting.plist` from your project.
