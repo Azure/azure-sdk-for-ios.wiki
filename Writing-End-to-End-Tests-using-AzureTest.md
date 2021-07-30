@@ -28,6 +28,7 @@ Most tests require some Azure resources to be set up prior to running, and these
 
 1. Create a class which implements `AzureTest.TestSettingsProtocol`. This model should consist of string-based properties which back credentials you need to supply to run tests live.
 2. Within your `Tests` folder, add the plist file created in step 3 above to the project. The file MUST MUST be named `test-settings.plist`, as this filename is part of the `.gitignore` and thus will not be committed as a change in source control.
+3. Ensure that `test-settings.plist` has target membership in the relevant test target(s).
 
 ## Writing Tests
 
