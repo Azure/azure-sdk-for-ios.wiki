@@ -5,6 +5,7 @@
 - **Testing**
   - [[Writing End to End Tests using AzureTest]]
   - [[iOS Testing Needs]]
+  - [[Using AppCenter]]
 - **Release**
   - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
