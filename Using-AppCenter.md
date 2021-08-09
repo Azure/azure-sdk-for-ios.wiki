@@ -2,11 +2,14 @@
 
 The process currently requires the ownership of the repo. If you do not own the repo, use a fork.
 
-## Requirements to Build on AppCenter
-AppCenter uses `xcodebuild` to building Swift/Objective-C. `xcodebuild` does not resolve implicit dependencies the way Xcode does. The build will not succeed unless the project and the local dependencies are in the same workspace container. The container itself should be a workspace.
+## To Build 
+_[New solution in progress]_
 
-Once your app's target and its local dependencies are within the same workspace container you can follow the instructions on AppCenter for building Swift/Objective-C
+(If your project doesn't have any internal dependencies, **skip to step 3**)
+1. Identify the internal dependencies of your project within the workspace
+2. Go to Product > Scheme > Manage Scheme and change your target's container as well as the dependencies' containers to be the same workspace
+3. Follow the [AppCenter Documentation for building Obj-C or Swift](https://docs.microsoft.com/en-us/appcenter/build/ios/) 
 
-## Changing The Containers
-You can change a target's container within Xcode by going to Product > Scheme > Manage Scheme.
-Inside the window you will see all your workspace targets and their containers.
+## To Test
+_[Documentation in progress]_
+
