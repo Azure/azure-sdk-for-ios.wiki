@@ -4,8 +4,8 @@
   - [[Style Guidance for Objective-C Code]]
 - **Testing**
   - [[Writing End to End Tests using AzureTest]]
-  - [[iOS Testing Needs]]
   - [[Testing in AppCenter]]
+  - [[iOS Testing Needs]]
 - **Release**
   - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
