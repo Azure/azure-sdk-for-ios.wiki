@@ -10,6 +10,11 @@
 ## Procedure Overview
 
 ## Procedure
+If you do not already have an app on AppCenter to upload your tests to, navigate to AppCenter and create an app. 
+
+From within your app on AppCenter, navigate to **Test > Test Runs** and click **New Test Run**
+
+
 The process for preparing and uploading your tests are outlined [here](https://docs.microsoft.com/en-us/appcenter/test-cloud/frameworks/xcuitest/)
 
 ### Troubleshooting
