@@ -7,8 +7,6 @@
 
 * If you don't have Node.js installed, use [this link ](https://nodejs.org/en/)
 
-## Procedure Overview
-
 ## Procedure
 If you do not already have an app on AppCenter to upload your tests to, navigate to AppCenter and create an app. 
 
