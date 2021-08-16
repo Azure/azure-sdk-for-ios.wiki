@@ -7,6 +7,8 @@
 
 * If you don't have Node.js installed, use [this link ](https://nodejs.org/en/)
 
+## Procedure Overview
+
 ## Procedure
 The process for preparing and uploading your tests are outlined [here](https://docs.microsoft.com/en-us/appcenter/test-cloud/frameworks/xcuitest/)
 
