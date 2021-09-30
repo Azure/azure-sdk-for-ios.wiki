@@ -7,6 +7,7 @@
   - [[Testing in AppCenter]]
   - [[iOS Testing Needs]]
 - **Release**
+  - [[Partner Release Process]]
   - [[Release Process]]
   - [[Publishing Jazzy Docs to GitHub.io]]
   - [[Publishing Cocoapods]]
