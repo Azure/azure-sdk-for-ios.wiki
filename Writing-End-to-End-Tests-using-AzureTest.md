@@ -22,7 +22,7 @@ Most tests require some Azure resources to be set up prior to running, and these
 
 1. Within the service folder for your framework (the folder directly beneath `sdk`), add resources to either the `test-resources.bicep` file or `test-resources.json`. This file will be used to deploy resources when your test is run live (such as while recording).
 2. If you need to do further setup with the resources created in step 1, add or modify the `test-resources-pre.ps1` or `test-resources-post.ps1` scripts to perform any necessary setup. By default, you can only use Powershell cmdlets. The necessary outputs from these scripts should be dumped into a file called `test-settings.plist` (see below).
-3. Run the following common engineering script to deploy your test resources: `./eng/common/TestResources/New-TestResources.ps1 <SERVICE_DIR>` 
+3. Run the following common engineering script from the root of the SDK repo to deploy your test resources: `./eng/common/TestResources/New-TestResources.ps1 <SERVICE_DIR>` 
 
 ## Storing Credentials
 
