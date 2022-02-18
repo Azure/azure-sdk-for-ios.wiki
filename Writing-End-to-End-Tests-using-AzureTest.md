@@ -37,6 +37,8 @@ Most tests require some Azure resources to be set up prior to running, and these
 3. Implement the `setUpTest` and/or `setUpTestWithError` method to load any values from your settings and set up your client in order to make service calls.
 4. Use your client to make service calls like you normally would. After you *first* run your tests in record mode, you must add the recording files to your project. Otherwise, the files will not be found when you attempt to play them back. Once the files have been added initially, re-recording tests will automatically update them.
 
+![Screen Shot 2022-02-18 at 3 57 40 PM](https://user-images.githubusercontent.com/5723682/154776294-5adaf029-d44b-4759-aa9a-522dc930dd54.png)
+
 ## Playing Back Tests
 
 1. Change the `TEST_MODE` environment variable in your target's Test scheme to "playback".
