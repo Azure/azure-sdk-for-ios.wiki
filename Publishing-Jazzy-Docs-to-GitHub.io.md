@@ -1,5 +1,5 @@
 1. Install the latest version of Jazzy with `gem install jazzy`.
-1. Run `pod install` to ensure the Pods project is up to date.
+1. Ensure you are on the `main` branch. Run `pod install` to ensure the Pods project is up to date.
 1. Ensure you are at the root directory of the repo.
 1. Ensure that all Jazzy configurations in `jazzy/*.yml` are updated with the current SDK version.
 1. Run `eng/scripts/build_api_docs.sh <library name> <library name> ...` to generate Jazzy docs for all the libraries that are published. This step also generates a new `index.html` page which has a link to ONLY the libraries you just generated. So if you only generated updated docs for one existing library, DO NOT replace the `index.html` page in step 9.
