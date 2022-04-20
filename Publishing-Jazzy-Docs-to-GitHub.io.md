@@ -1,4 +1,4 @@
-1. Install the latest version of Jazzy with `gem install jazzy` and your pod repos are up-to-date with `pod repo update`.
+1. Install the latest version of Jazzy with `gem install jazzy` and your pod repo is up-to-date with `pod repo update trunk`.
 1. Ensure you are on the `main` branch. Run `pod install` to ensure the Pods project is up-to-date.
 1. Ensure you are at the root directory of the repo.
 1. Ensure that all Jazzy configurations in `jazzy/*.yml` are updated with the current SDK version.
