@@ -6,4 +6,4 @@
 1. Once the first stage of the build has passed, you can delete the version bump branch. It is preferable to do this now as it is more difficult to do once a tag is created in the next step with the same name.
 1. Once the first stage of the pipeline has passed, the second Release stage awaits approval. For service branches with multiple SDKs (ex: communication) ensure you only approve the release of your SDK. Do not touch any other SDKs. You will need specific permissions to approve the release of SDKs.
 1. Approving the release will automatically create the necessary tag in the `azure-sdk-for-ios` repo, will publish to CocoaPods, and will sync the SwiftPM mirror repo and tag it appropriately. 
-1. [Generate and publish the Jazzy documentation](https://github.com/Azure/azure-sdk-for-ios/wiki/Publishing-Jazzy-Docs-to-GitHub.io).
+1. Contact the SDK team to update the generated Jazzy docs.
