@@ -3,7 +3,7 @@
     * Run `python eng/scripts/version.py update <old_version> <new_version> <MODULE>` ('python' binary may be 'python3' depending on env). 
     * Ensure the PR branch is off the main repo and not a fork. 
     * Use the branch name `<MODULE>_<version>`. Naming the branch in this way allows you to use the `tag` parameter in files before actually creating the tag in Github.
-1. Build the 'AzureSDKSmokeTest' project
+1. Build/Verify the 'AzureSDKSmokeTest' project
     * Set the environment variable PODSPEC_BRANCH to the release branch before running `pod install`
     * Run pod install for 'AzureSDKSmokeTest'
     * Set the environment variable POD_LINKAGE set to "dynamic" and "staticframework"
