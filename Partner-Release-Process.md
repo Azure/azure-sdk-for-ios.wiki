@@ -10,7 +10,7 @@
     * Ensure the project builds successfully without errors
 1. With approval from the AzureSDK team and a passing CI, merge the PR. 
     * _Note:_ Do **not** delete the branch at this point. The CI will need this branch when you queue the internal build in the next step.
-1. In the internal [Azure Devops](https://dev.azure.com/azure-sdk) pipeline, queue a manual build off of main for your service's pipeline (ex: `ci - communication`). 
+1. In the internal [Azure Devops](https://dev.azure.com/azure-sdk) pipeline, queue a manual build off of `main` for your service's pipeline (ex: `ci - communication`). 
     * You must have permissions to queue manual builds. 
     * This unlocks the automated release pipeline.
 1. Once the first stage of the build has passed, you can delete the version bump branch. It is preferable to do this now as it is more difficult to do once a tag is created in the next step with the same name.
