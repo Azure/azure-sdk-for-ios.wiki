@@ -7,7 +7,7 @@
     * Set the environment variable PODSPEC_BRANCH to the release branch before running `pod install`
     * Run pod install for 'AzureSDKSmokeTest'
     * Set the environment variable POD_LINKAGE set to "dynamic" and "staticframework"
-    * Ensure the project builds successfully
+    * Ensure the project builds successfully without errors
 1. Do a fresh `pod install` of the `AzureSDKSmokeTest` project and verify that it builds without any errors. .
 1. With approval from the AzureSDK team and a passing CI, merge the PR. _Note:_ Do **not** delete the branch at this point. The CI will need this branch when you queue the internal build in the next step.
 1. In the internal [Azure Devops](https://dev.azure.com/azure-sdk) pipeline, queue a manual build of your service's pipeline (ex: `ci - communication`). You must have permissions to queue manual builds. This unlocks the automated release pipeline.
